@@ -84,7 +84,7 @@
       mode: "0755"
     - path: "{{ nova_conf_version_dir }}/provider_config"
       owner: "root"
-      mode: "0640"
+      mode: "0750"
     - path: "/etc/sudoers.d"
       mode: "0750"
       owner: "root"
